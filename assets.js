@@ -1,0 +1,23 @@
+window.ASSET_IMAGES = {
+  "abai-logo": "./assets/abai-logo.png",
+  "aksu-zhabagly": "./assets/aksu-zhabagly.jpg",
+  "altyn-emel": "./assets/altyn-emel.jpg",
+  "balkhash": "./assets/balkhash.jpg",
+  "bektau-ata": "./assets/bektau-ata.jpg",
+  "belukha": "./assets/belukha.jpg",
+  "big-almaty": "./assets/big-almaty.jpg",
+  "bozzhyra": "./assets/bozzhyra.jpg",
+  "burabay": "./assets/burabay.jpg",
+  "charyn": "./assets/charyn.jpg",
+  "ili": "./assets/ili.jpg",
+  "irtysh": "./assets/irtysh.jpg",
+  "kaindy": "./assets/kaindy.jpg",
+  "khan-tengri": "./assets/khan-tengri.jpg",
+  "kolsai": "./assets/kolsai.jpg",
+  "kyzylkup": "./assets/kyzylkup.jpg",
+  "kz-diorama": "./assets/kz-diorama.jpg",
+  "kz-game-map": "./assets/kz-game-map.png",
+  "rb-greig-tulip": "./assets/rb-greig-tulip.jpg",
+  "rb-snow-leopard": "./assets/rb-snow-leopard.jpg",
+  "syr-darya": "./assets/syr-darya.jpg"
+};
